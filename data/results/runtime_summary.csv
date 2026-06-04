@@ -1,0 +1,6 @@
+method,avg_runtime_ms
+median,116.1
+max_median,241.301
+gmm,228.523
+adaptive_gmm,377.451
+edge_aware_adaptive_gmm,318.523
